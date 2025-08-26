@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>First Love Educational Complex</title>
+  <!-- Linking external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>First Love Educational Complex, Gulumpe</h1>
+    <p>Motto: Discipline, Perseverance and Excellence</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#academics">Academics</a>
+    <a href="#admissions">Admissions</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+    <a href="#histort">History</a>
+    <a href="#staff name">Staff Name</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to First Love Educational Complex, Gulumpe</h2>
+    <p style="text-align:center;">FIRST LOVE EDUCATIONAL COMPLEX, Is a friendly, welcoming School where Children are happy and enjoy Learning.</p>
+    <div class="gallery">
+      <img src="paul.jpg" alt="paul.jpg">
+      background-image: url(img/paul.jpg);
+        <img src="student.jpg" alt="student.jpg">
+        background-image: url(img/student.jpg);
+      background-size: contain;
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      First Love Educational Complex, located in Gulumpe, is dedicated to academic excellence and character training. 
+      We provide a safe and stimulating environment where every student can achieve their full potential.
+    </p>
+
+    <div class="subsection">
+      <h3>Our Mission</h3>
+      <p>
+        Empowering minds, nurturing hearts, and shaping futures, First Love Educational Complex, Gulumpe is committed
+        to providing a holistic education that forster Academic Excellence, Spiritual Growth, and character development
+        preparing studens to become responsible, compassionate, and innovative leaders and beyoung, or
+        To provide holistic education that nurtures academic excellence, moral integrity, and practical life skills, 
+        equipping learners to positively impact society.
+      </p>
+    </div>
+
+    <div class="subsection">
+      <h3>Our Vision</h3>
+      <p>
+        Our Vision is to grow GREAT Citizins empowered to live successfuly in their personal and Global,
+        To be a center of excellence in Ghana and beyond, raising disciplined, innovative, and God-fearing leaders 
+        for the future.
+      </p>
+    </div>
+  </section>
+
+  <div class="subsection">
+      <h3>History</h3>
+      <p>
+        First Love Educational Complex was established in 2018 as a response to the growing need for quality and holistic education within the community. From its humble beginnings, the school was founded on the belief that every child deserves the opportunity to learn in an environment that nurtures both academic excellence and moral discipline.
+The vision of the school has always been to raise students who are not only knowledgeable but also responsible, creative, and grounded in strong values. Over the years, First Love Educational Complex has grown steadily, expanding its facilities and programs to meet the educational needs of learners from diverse backgrounds.
+Since its establishment, the institution has become a place where students are encouraged to discover their talents, pursue excellence, and develop leadership skills. Through dedicated teaching, modern learning resources, and a supportive environment, the school continues to prepare young minds to make meaningful contributions to society.
+Today, First Love Educational Complex stands as a beacon of hope and progress, producing disciplined, hardworking, and visionary students who are ready to face the future with confidence and power.
+</p>
+    </div>
+  </section>
+
+  <section id="academics">
+    <h2>Academics</h2>
+    <ul>
+      <li>Nursery & Kindergarten</li>
+      <li>Primary School</li>
+      <li>Junior High School (JHS)</li>
+    </ul>
+  </section>
+
+  <section id="admissions">
+    <h2>Admissions</h2>
+    <p>Join our family today! We welcome applications for all grade levels. Click below to apply.</p>
+    <p style="text-align:center;">
+      <button class="btn" onclick="showForm()">Apply Now</button>
+    </p>
+
+    <!-- Hidden Admission Form -->
+    <div id="admissionForm">
+      <h3 style="text-align:center; color:#003366;">Admission Application Form</h3>
+      <form onsubmit="submitForm(event)">
+        <label for="first">First Name:</label>
+        <input type="text" id="first" required>
+
+        <label for="middle">Middle Name:</label>
+        <input type="text" id="middle">
+
+        <label for="last">Last Name:</label>
+        <input type="text" id="last" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" required>
+
+        <label for="grade">Grade Level Applying For:</label>
+        <select id="grade" required>
+          <option value="">-- Select --</option>
+          <option>Nursery</option>
+          <option>Kindergarten</option>
+          <option>Primary</option>
+          <option>JHS</option>
+        </select>
+
+        <label for="message">Why do you want to join our school?</label>
+        <textarea id="message" rows="4"></textarea>
+
+        <button type="submit">Submit Application</button>
+      </form>
+      <p id="successMessage">Your application has been submitted successfully!</p>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+     <img src="paul.jpg" alt="paul.jpg">
+     <img src="OIP.webp" alt="OIP">
+     <img src="3.jpg" alt="3">
+     <img src="55.jpg" alt="55">
+      <img src="clla.jpg" alt="clla">
+      <img src="laa.jpg" alt="laa">
+      <img src="first.jpg" alt="first.jpg">
+      <img src="student.jpg" alt="student.jpg">
+      <img src="24.jpg" alt="24.jpg">
+      <img src="ppd.jpg" alt="ppd.jpg">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d501862.11878955635!2d-1.0143!3d8.5582!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfda8d40e92ff7d7%3A0x9b70752a8dfbb7b2!2sGulumpe!5e0!3m2!1sen!2sgh!4v1693412678956"></iframe>
+    </div>
+    <div class="contact-info">
+      <p><strong>Address:</strong> First Love Educational Complex, Gulumpe, Ghana</p>
+      <p><strong>Region:</strong> Bono East Region, Kintampo North, Ghana</p>
+      <p><strong>Phone:</strong> +233 24 247743975 / 249096024</p>
+      <p><strong>Email:</strong> info@firstloveedu.com / paultamanjadinabey@gmail.com</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 First Love Educational Complex, Gulumpe | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function showForm() {
+      document.getElementById("admissionForm").style.display = "block";
+      document.getElementById("admissionForm").scrollIntoView({behavior:"smooth"});
+    }
+
+    function submitForm(event) {
+      event.preventDefault();
+      document.getElementById("successMessage").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
